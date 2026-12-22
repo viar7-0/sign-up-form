@@ -6,7 +6,7 @@ body{
 }
 .main{
     
-    flex-direction:column;
+
     padding-top: 200px;
     padding-left: 30px;
     padding-right: 80px;
@@ -26,4 +26,28 @@ img{
 .extra{
     padding: 20px 0px;
     font-size: 34px;
+}
+.frm{
+
+    max-width: 900px;
+    margin:20px  0px;
+}
+.fields{
+    display:flex;
+    flex-wrap: wrap;
+    gap:20px 40px ;
+}
+.fields > div{
+    width:calc(50% - 20px);
+}
+.fields label,
+.fields input {
+    display: block;
+    width: 100%;
+    box-sizing: border-box; 
+}
+button{
+    width: 20%;
+    padding: 8px ;
+    margin:10px 0px 30px 0px;
 }
