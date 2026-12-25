@@ -50,6 +50,9 @@ button{
     width: 20%;
     padding: 8px ;
     margin:10px 0px 30px 0px;
+    background-color: green;
+    color: white;
+    border-radius: 8px;
 }
 .fields input {
     margin-top: 6px;
@@ -62,4 +65,8 @@ button{
 }
 .fields input:invalid{
     border-color: red;
+}
+a{
+    color: rgb(49, 129, 62);
+    text-decoration: none;
 }
